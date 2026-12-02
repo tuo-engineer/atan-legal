@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-02T15:50:31.001824+00:00",
+  "scraped_at": "2026-12-02T15:55:23.271068+00:00",
   "source_summary": {
     "ilan_gov_tr": 22,
     "iskur": 57,
@@ -39397,7 +39397,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-02T15:49:11.169703Z",
+      "checked_at": "2026-12-02T15:54:58.395252Z",
       "skipped_known": 20
     },
     "kamuilan_sbb": {
@@ -39406,7 +39406,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-02T15:49:11.603643Z",
+      "checked_at": "2026-12-02T15:54:58.716350Z",
       "skipped_known": 63
     },
     "iskur": {
@@ -39414,9 +39414,9 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 5,
-      "checked_at": "2026-12-02T15:49:48.239546Z",
-      "skipped_known": 47
+      "fetched_count": 0,
+      "checked_at": "2026-12-02T15:55:20.086958Z",
+      "skipped_known": 52
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
@@ -39424,7 +39424,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-02T15:49:48.876460Z",
+      "checked_at": "2026-12-02T15:55:20.704393Z",
       "skipped_known": 19
     },
     "ilan_gov_tr": {
@@ -39432,19 +39432,19 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 3,
-      "checked_at": "2026-12-02T15:49:49.419263Z",
-      "skipped_known": 2
+      "fetched_count": 0,
+      "checked_at": "2026-12-02T15:55:21.011901Z",
+      "skipped_known": 5
     },
     "kariyer_kapisi": {
       "source_name": "kariyer_kapisi",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-02T15:49:50.234235Z",
-      "skipped_known": 29
+      "fetched_count": 0,
+      "checked_at": "2026-12-02T15:55:21.462002Z",
+      "skipped_known": 30
     }
   },
-  "feed_version": "249e68d7d1a95f30"
+  "feed_version": "28eaa9bc04f99ea2"
 }
