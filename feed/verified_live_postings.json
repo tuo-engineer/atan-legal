@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-02T11:11:13.016267+00:00",
+  "scraped_at": "2026-12-02T11:35:44.681925+00:00",
   "source_summary": {
     "ilan_gov_tr": 15,
     "iskur": 53,
@@ -1237,7 +1237,7 @@
     {
       "source": "iskur",
       "external_id": "iskur_kurum_disi_bit_2cd199dc753a802d",
-      "announcement_title": "Erzurum Narman Süt Ürün. İnş. Taah. Turz. Ener. Loj. San. Tic. A.Ş. (İşçi) - Narman Suet Ürünleri",
+      "announcement_title": "Erzurum Narman Süt Ürün. İnş. Taah. Turz. Ener. Loj. San. Tic. A.Ş. (İşçi) - Narman Süt Ürünleri",
       "institution": "Narman Süt Ürün. İnş. Taah. Turz. Ener. Loj. San. Tic. A.Ş.",
       "url": "https://www.iskur.gov.tr/medya/intdc3wa/narman-suet-ueruenleri.pdf",
       "apply_url": "https://www.iskur.gov.tr/medya/intdc3wa/narman-suet-ueruenleri.pdf",
@@ -38365,60 +38365,6 @@
       "row_fingerprint": "d8a29fd69d031779a5bd738db824519ca7164e3a2faada4bfcec9966a2b46b59"
     }
   ],
-  "source_health": {
-    "yerelyonetimler": {
-      "source_name": "yerelyonetimler",
-      "status_code": 200,
-      "ok": true,
-      "error_message": null,
-      "fetched_count": 2,
-      "checked_at": "2026-12-02T11:08:45.361919Z",
-      "skipped_known": 18
-    },
-    "kamuilan_sbb": {
-      "source_name": "kamuilan_sbb",
-      "status_code": 200,
-      "ok": true,
-      "error_message": null,
-      "fetched_count": 4,
-      "checked_at": "2026-12-02T11:08:52.721029Z",
-      "skipped_known": 59
-    },
-    "iskur": {
-      "source_name": "iskur",
-      "status_code": 200,
-      "ok": true,
-      "error_message": null,
-      "fetched_count": 7,
-      "checked_at": "2026-12-02T11:09:34.920609Z",
-      "skipped_known": 45
-    },
-    "resmi_gazete": {
-      "source_name": "resmi_gazete",
-      "status_code": 200,
-      "ok": true,
-      "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-02T11:09:42.932710Z"
-    },
-    "ilan_gov_tr": {
-      "source_name": "ilan_gov_tr",
-      "status_code": 200,
-      "ok": true,
-      "error_message": null,
-      "fetched_count": 2,
-      "checked_at": "2026-12-02T11:09:43.366450Z",
-      "skipped_known": 1
-    },
-    "kariyer_kapisi": {
-      "source_name": "kariyer_kapisi",
-      "status_code": 200,
-      "ok": true,
-      "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-02T11:09:44.182401Z",
-      "skipped_known": 28
-    }
-  },
-  "feed_version": "af0818f8e50b47ba"
+  "source_health": {},
+  "feed_version": "b3df320abf5bf420"
 }
