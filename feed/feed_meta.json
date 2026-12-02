@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "feed_version": "af0818f8e50b47ba",
+  "scraped_at": "2026-12-02T11:11:13.016267+00:00",
+  "total_count": 445,
+  "source_summary": {
+    "ilan_gov_tr": 15,
+    "iskur": 53,
+    "kamuilan_sbb": 321,
+    "kariyer_kapisi": 27,
+    "resmi_gazete": 6,
+    "yerelyonetimler": 23
+  }
+}
