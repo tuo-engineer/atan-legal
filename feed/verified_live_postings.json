@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-05T11:27:44.537512+00:00",
+  "scraped_at": "2026-12-05T15:29:59.388983+00:00",
   "source_summary": {
     "ilan_gov_tr": 67,
     "iskur": 55,
@@ -36779,7 +36779,7 @@
       "institution": "Gelir İdaresi Başkanlığı",
       "url": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
       "apply_url": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
-      "province": "AFYONKARAHİSAR",
+      "province": "ESKİŞEHİR",
       "district": "",
       "position_title": "Sözleşmeli Destek Personeli",
       "quota_count": 1,
@@ -36854,8 +36854,8 @@
       "is_ministry_of_justice_clerk_exempt_2025": false,
       "published_at": "2026-11-29",
       "deadline_at": null,
-      "raw_snippet": "GÖREV YERİ: AFYONKARAHİSAR | SAYI: 1",
-      "row_fingerprint": "0b4b1cdb282934d8fb95591ad7c22d76db39007406aeab140fb4d5b1eeb1beff"
+      "raw_snippet": "GÖREV YERİ: ESKİŞEHİR | SAYI: 1",
+      "row_fingerprint": "00fe816419cdec303b558b83a47c51c6e83a13476cd71891cbeae934cdbf9572"
     },
     {
       "source": "ilan_gov_tr",
@@ -45719,7 +45719,7 @@
       "ok": false,
       "error_message": "Timeout: timed out",
       "fetched_count": 0,
-      "checked_at": "2026-12-05T11:26:25.014765Z"
+      "checked_at": "2026-12-05T15:28:54.837169Z"
     },
     "kamuilan_sbb": {
       "source_name": "kamuilan_sbb",
@@ -45727,7 +45727,7 @@
       "ok": false,
       "error_message": "HTTP 403: Client error '403 Forbidden' for url 'https://kamuilan.sbb.gov.tr/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "fetched_count": 0,
-      "checked_at": "2026-12-05T11:26:26.404984Z"
+      "checked_at": "2026-12-05T15:28:55.836844Z"
     },
     "iskur": {
       "source_name": "iskur",
@@ -45735,8 +45735,8 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 6,
-      "checked_at": "2026-12-05T11:27:23.077339Z",
-      "skipped_known": 45
+      "checked_at": "2026-12-05T15:29:41.190854Z",
+      "skipped_known": 42
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
@@ -45744,7 +45744,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-05T11:27:34.385585Z",
+      "checked_at": "2026-12-05T15:29:48.527015Z",
       "skipped_known": 4
     },
     "ilan_gov_tr": {
@@ -45753,7 +45753,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-05T11:27:35.760156Z",
+      "checked_at": "2026-12-05T15:29:49.519365Z",
       "skipped_known": 3
     },
     "kariyer_kapisi": {
@@ -45762,9 +45762,9 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-05T11:27:37.418120Z",
+      "checked_at": "2026-12-05T15:29:53.606555Z",
       "skipped_known": 32
     }
   },
-  "feed_version": "a0c20f4a563318b1"
+  "feed_version": "9482608cd2993d71"
 }
