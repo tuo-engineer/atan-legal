@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-06T11:30:38.837076+00:00",
+  "scraped_at": "2026-12-06T14:45:33.249319+00:00",
   "source_summary": {
     "ilan_gov_tr": 50,
     "iskur": 42,
@@ -40406,27 +40406,27 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 2,
-      "checked_at": "2026-12-06T11:27:19.355150Z",
-      "skipped_known": 17
+      "fetched_count": 0,
+      "checked_at": "2026-12-06T14:45:07.832878Z",
+      "skipped_known": 19
     },
     "kamuilan_sbb": {
       "source_name": "kamuilan_sbb",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 7,
-      "checked_at": "2026-12-06T11:27:20.650410Z",
-      "skipped_known": 55
+      "fetched_count": 0,
+      "checked_at": "2026-12-06T14:45:08.209911Z",
+      "skipped_known": 62
     },
     "iskur": {
       "source_name": "iskur",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 7,
-      "checked_at": "2026-12-06T11:27:52.213099Z",
-      "skipped_known": 36
+      "fetched_count": 0,
+      "checked_at": "2026-12-06T14:45:29.607388Z",
+      "skipped_known": 43
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
@@ -40434,25 +40434,27 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-06T11:27:56.896771Z"
+      "checked_at": "2026-12-06T14:45:30.281145Z",
+      "skipped_known": 4
     },
     "ilan_gov_tr": {
       "source_name": "ilan_gov_tr",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 3,
-      "checked_at": "2026-12-06T11:27:57.872344Z"
+      "fetched_count": 0,
+      "checked_at": "2026-12-06T14:45:30.611385Z",
+      "skipped_known": 3
     },
     "kariyer_kapisi": {
       "source_name": "kariyer_kapisi",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 5,
-      "checked_at": "2026-12-06T11:28:00.777411Z",
-      "skipped_known": 27
+      "fetched_count": 0,
+      "checked_at": "2026-12-06T14:45:30.993584Z",
+      "skipped_known": 32
     }
   },
-  "feed_version": "f3026ea79858d898"
+  "feed_version": "b9008faa76d69fde"
 }
