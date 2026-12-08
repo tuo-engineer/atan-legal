@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T11:32:26.333031+00:00",
+  "scraped_at": "2026-12-08T15:45:17.226789+00:00",
   "source_summary": {
     "ilan_gov_tr": 74,
     "iskur": 58,
@@ -36126,6 +36126,91 @@
       "institution": "Gelir İdaresi Başkanlığı",
       "url": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
       "apply_url": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
+      "province": "ESKİŞEHİR",
+      "district": "",
+      "position_title": "Sözleşmeli Destek Personeli",
+      "quota_count": 1,
+      "cadre_status": "sozlesmeli_4b",
+      "is_5393_49_tekniker": false,
+      "accepted_education_levels": [
+        "onlisans"
+      ],
+      "max_education_level": null,
+      "accepted_department_codes": [
+        "3001",
+        "3188",
+        "3461"
+      ],
+      "accepted_department_names": [
+        "Ön Lisans Genel",
+        "Otobüs Şoförlüğü (Kaptanlık)",
+        "Personel"
+      ],
+      "accepted_umbrella_groups": [],
+      "required_title_classes": [],
+      "kpss_required": true,
+      "kpss_score_type": "P93",
+      "kpss_min_score": 70.0,
+      "kpss_year": null,
+      "is_kpss_free_kura": false,
+      "is_temporary_program": false,
+      "special_status": "normal",
+      "special_statuses": [],
+      "max_age": null,
+      "min_age": 18,
+      "age_gun_almamis": false,
+      "age_base_rule": "exam_date",
+      "exam_date": null,
+      "gender_requirement": "any",
+      "residence_scope": "national",
+      "min_residence_months": 0,
+      "residence_commitment_allowed": false,
+      "military_requirement": "none",
+      "required_driving_classes": [
+        "D"
+      ],
+      "min_driving_years": 0,
+      "requires_manual_gear": false,
+      "requires_src": [],
+      "requires_psychotechnic": false,
+      "height_weight_rule": "none",
+      "requires_no_claustrophobia_acrophobia": false,
+      "requires_shift_work": false,
+      "requires_hazardous_health_report": false,
+      "requires_travel_field": false,
+      "requires_security_clearance": false,
+      "forbids_upper_education": false,
+      "forbids_active_orgun_student": false,
+      "requires_no_pension": true,
+      "applies_4b_1year_rule": true,
+      "forbids_active_sgk": false,
+      "min_experience_months": 0,
+      "experience_field": null,
+      "required_certificate_ids": [],
+      "accepted_certificate_authorities": [],
+      "min_certificate_hours": null,
+      "cert_must_precede_announcement": false,
+      "min_cert_age_months": 0,
+      "transcript_accepted_for_computer": false,
+      "min_keyboard_words_3min": 0,
+      "min_yds_score": null,
+      "required_language": null,
+      "application_method": "online",
+      "selection_multiplier": "unknown",
+      "is_visual_scan": false,
+      "is_ministry_of_justice_clerk_exempt_2025": false,
+      "published_at": "2026-11-29",
+      "deadline_at": null,
+      "raw_snippet": "GÖREV YERİ: ESKİŞEHİR | SAYI: 1",
+      "row_fingerprint": "00fe816419cdec303b558b83a47c51c6e83a13476cd71891cbeae934cdbf9572"
+    },
+    {
+      "source": "ilan_gov_tr",
+      "external_id": "2307873",
+      "announcement_title": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
+      "institution": "Gelir İdaresi Başkanlığı",
+      "url": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
+      "apply_url": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
       "province": "ANKARA",
       "district": "",
       "position_title": "Sözleşmeli Destek Personeli",
@@ -36288,91 +36373,6 @@
       "deadline_at": null,
       "raw_snippet": "GÖREV YERİ: İSTANBUL | SAYI: 7",
       "row_fingerprint": "7a11f9f4a6db7b38e29a4b4fb6ae268f49f4747ac246cc66a5daf96962486905"
-    },
-    {
-      "source": "ilan_gov_tr",
-      "external_id": "2307873",
-      "announcement_title": "Gelir İdaresi Başkanlığı Sözleşmeli Destek Personeli Alım İlanı",
-      "institution": "Gelir İdaresi Başkanlığı",
-      "url": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
-      "apply_url": "https://www.ilan.gov.tr/ilan/2307873/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligi-sozlesmeli-destek-personeli-alim-ilani",
-      "province": "MERSİN",
-      "district": "",
-      "position_title": "Sözleşmeli Destek Personeli",
-      "quota_count": 1,
-      "cadre_status": "sozlesmeli_4b",
-      "is_5393_49_tekniker": false,
-      "accepted_education_levels": [
-        "onlisans"
-      ],
-      "max_education_level": null,
-      "accepted_department_codes": [
-        "3001",
-        "3188",
-        "3461"
-      ],
-      "accepted_department_names": [
-        "Ön Lisans Genel",
-        "Otobüs Şoförlüğü (Kaptanlık)",
-        "Personel"
-      ],
-      "accepted_umbrella_groups": [],
-      "required_title_classes": [],
-      "kpss_required": true,
-      "kpss_score_type": "P93",
-      "kpss_min_score": 70.0,
-      "kpss_year": null,
-      "is_kpss_free_kura": false,
-      "is_temporary_program": false,
-      "special_status": "normal",
-      "special_statuses": [],
-      "max_age": null,
-      "min_age": 18,
-      "age_gun_almamis": false,
-      "age_base_rule": "exam_date",
-      "exam_date": null,
-      "gender_requirement": "any",
-      "residence_scope": "national",
-      "min_residence_months": 0,
-      "residence_commitment_allowed": false,
-      "military_requirement": "none",
-      "required_driving_classes": [
-        "D"
-      ],
-      "min_driving_years": 0,
-      "requires_manual_gear": false,
-      "requires_src": [],
-      "requires_psychotechnic": false,
-      "height_weight_rule": "none",
-      "requires_no_claustrophobia_acrophobia": false,
-      "requires_shift_work": false,
-      "requires_hazardous_health_report": false,
-      "requires_travel_field": false,
-      "requires_security_clearance": false,
-      "forbids_upper_education": false,
-      "forbids_active_orgun_student": false,
-      "requires_no_pension": true,
-      "applies_4b_1year_rule": true,
-      "forbids_active_sgk": false,
-      "min_experience_months": 0,
-      "experience_field": null,
-      "required_certificate_ids": [],
-      "accepted_certificate_authorities": [],
-      "min_certificate_hours": null,
-      "cert_must_precede_announcement": false,
-      "min_cert_age_months": 0,
-      "transcript_accepted_for_computer": false,
-      "min_keyboard_words_3min": 0,
-      "min_yds_score": null,
-      "required_language": null,
-      "application_method": "online",
-      "selection_multiplier": "unknown",
-      "is_visual_scan": false,
-      "is_ministry_of_justice_clerk_exempt_2025": false,
-      "published_at": "2026-11-29",
-      "deadline_at": null,
-      "raw_snippet": "GÖREV YERİ: MERSİN | SAYI: 1",
-      "row_fingerprint": "d2f8335b33132630f3f1d591a2606baf42f41b80c7861ffd497af65020bb4ad5"
     },
     {
       "source": "kariyer_kapisi",
@@ -46699,7 +46699,7 @@
       "ok": false,
       "error_message": "Timeout: timed out",
       "fetched_count": 0,
-      "checked_at": "2026-12-08T11:30:07.555261Z"
+      "checked_at": "2026-12-08T15:44:13.032597Z"
     },
     "kamuilan_sbb": {
       "source_name": "kamuilan_sbb",
@@ -46707,16 +46707,15 @@
       "ok": false,
       "error_message": "HTTP 403: Client error '403 Forbidden' for url 'https://kamuilan.sbb.gov.tr/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "fetched_count": 0,
-      "checked_at": "2026-12-08T11:30:08.968204Z"
+      "checked_at": "2026-12-08T15:44:14.167273Z"
     },
     "iskur": {
       "source_name": "iskur",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 10,
-      "checked_at": "2026-12-08T11:31:32.704520Z",
-      "skipped_known": 40
+      "fetched_count": 0,
+      "checked_at": "2026-12-08T15:44:20.234393Z"
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
@@ -46724,7 +46723,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-08T11:31:39.410242Z",
+      "checked_at": "2026-12-08T15:45:08.445184Z",
       "skipped_known": 4
     },
     "ilan_gov_tr": {
@@ -46733,7 +46732,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-08T11:31:40.667209Z",
+      "checked_at": "2026-12-08T15:45:09.868111Z",
       "skipped_known": 3
     },
     "kariyer_kapisi": {
@@ -46741,10 +46740,10 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-08T11:31:58.729769Z",
-      "skipped_known": 33
+      "fetched_count": 0,
+      "checked_at": "2026-12-08T15:45:11.570597Z",
+      "skipped_known": 34
     }
   },
-  "feed_version": "c1fec58856b2ceb8"
+  "feed_version": "de8d42fbe652b7c0"
 }
