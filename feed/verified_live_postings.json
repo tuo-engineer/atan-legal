@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T19:21:53.103797+00:00",
+  "scraped_at": "2026-12-09T19:24:40.938184+00:00",
   "source_summary": {
     "ilan_gov_tr": 58,
     "iskur": 53,
@@ -37096,53 +37096,54 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-09T19:18:26.582864Z",
-      "skipped_known": 20
+      "checked_at": "2026-12-09T19:24:14.955723Z",
+      "skipped_known": 9
     },
     "kamuilan_sbb": {
       "source_name": "kamuilan_sbb",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-09T19:18:28.110670Z",
-      "skipped_known": 63
+      "fetched_count": 0,
+      "checked_at": "2026-12-09T19:24:15.245792Z",
+      "skipped_known": 64
     },
     "iskur": {
       "source_name": "iskur",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 19,
-      "checked_at": "2026-12-09T19:19:30.613416Z",
-      "skipped_known": 39
+      "fetched_count": 0,
+      "checked_at": "2026-12-09T19:24:36.035614Z",
+      "skipped_known": 58
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 2,
-      "checked_at": "2026-12-09T19:19:37.011397Z"
+      "fetched_count": 0,
+      "checked_at": "2026-12-09T19:24:36.727112Z",
+      "skipped_known": 12
     },
     "ilan_gov_tr": {
       "source_name": "ilan_gov_tr",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 3,
-      "checked_at": "2026-12-09T19:19:39.163693Z",
-      "skipped_known": 1
+      "fetched_count": 0,
+      "checked_at": "2026-12-09T19:24:38.059375Z",
+      "skipped_known": 4
     },
     "kariyer_kapisi": {
       "source_name": "kariyer_kapisi",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-09T19:19:39.781115Z",
-      "skipped_known": 29
+      "fetched_count": 0,
+      "checked_at": "2026-12-09T19:24:38.416005Z",
+      "skipped_known": 30
     }
   },
-  "feed_version": "53636e9461c8d239"
+  "feed_version": "ecbf67b59bb1b177"
 }
