@@ -1,10 +1,10 @@
 {
   "ok": true,
-  "feed_version": "95cd7f35ae0887eb",
-  "scraped_at": "2026-12-10T16:24:24.944580+00:00",
-  "total_count": 487,
+  "feed_version": "0f9bc6131d9ea154",
+  "scraped_at": "2026-12-10T19:59:39.870084+00:00",
+  "total_count": 486,
   "source_summary": {
-    "ilan_gov_tr": 82,
+    "ilan_gov_tr": 81,
     "iskur": 64,
     "kamuilan_sbb": 199,
     "kariyer_kapisi": 48,
