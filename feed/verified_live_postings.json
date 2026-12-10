@@ -1,14 +1,14 @@
 {
-  "scraped_at": "2026-12-10T16:24:24.944580+00:00",
+  "scraped_at": "2026-12-10T19:59:39.870084+00:00",
   "source_summary": {
-    "ilan_gov_tr": 82,
+    "ilan_gov_tr": 81,
     "iskur": 64,
     "kamuilan_sbb": 199,
     "kariyer_kapisi": 48,
     "resmi_gazete": 78,
     "yerelyonetimler": 16
   },
-  "total_count": 487,
+  "total_count": 486,
   "postings": [
     {
       "source": "iskur",
@@ -30391,95 +30391,6 @@
       "cadre_status": "osym_merkezi",
       "is_5393_49_tekniker": false,
       "accepted_education_levels": [
-        "lisans"
-      ],
-      "max_education_level": null,
-      "accepted_department_codes": [
-        "4419",
-        "4421",
-        "4431",
-        "4621",
-        "4243"
-      ],
-      "accepted_department_names": [
-        "Hukuk",
-        "İktisat",
-        "İşletme",
-        "Elektronik",
-        "Fotoğraf"
-      ],
-      "accepted_umbrella_groups": [
-        "iibf"
-      ],
-      "required_title_classes": [],
-      "kpss_required": true,
-      "kpss_score_type": "P3",
-      "kpss_min_score": 70.0,
-      "kpss_year": null,
-      "is_kpss_free_kura": false,
-      "is_temporary_program": false,
-      "special_status": "normal",
-      "special_statuses": [],
-      "max_age": 35,
-      "min_age": 18,
-      "age_gun_almamis": false,
-      "age_base_rule": "jan1_exam_year",
-      "exam_date": null,
-      "gender_requirement": "any",
-      "residence_scope": "national",
-      "min_residence_months": 0,
-      "residence_commitment_allowed": false,
-      "military_requirement": "none",
-      "required_driving_classes": [],
-      "min_driving_years": 0,
-      "requires_manual_gear": false,
-      "requires_src": [],
-      "requires_psychotechnic": false,
-      "height_weight_rule": "none",
-      "requires_no_claustrophobia_acrophobia": false,
-      "requires_shift_work": false,
-      "requires_hazardous_health_report": false,
-      "requires_travel_field": false,
-      "requires_security_clearance": false,
-      "forbids_upper_education": false,
-      "forbids_active_orgun_student": false,
-      "requires_no_pension": true,
-      "applies_4b_1year_rule": false,
-      "forbids_active_sgk": false,
-      "min_experience_months": 0,
-      "experience_field": null,
-      "required_certificate_ids": [],
-      "accepted_certificate_authorities": [],
-      "min_certificate_hours": null,
-      "cert_must_precede_announcement": false,
-      "min_cert_age_months": 0,
-      "transcript_accepted_for_computer": false,
-      "min_keyboard_words_3min": 0,
-      "min_yds_score": null,
-      "required_language": null,
-      "application_method": "mixed",
-      "selection_multiplier": "unknown",
-      "is_visual_scan": false,
-      "is_ministry_of_justice_clerk_exempt_2025": false,
-      "published_at": "2026-11-29",
-      "deadline_at": null,
-      "raw_snippet": "GELİR İDARESİ BAŞKANLIĞI DEVLET GELİR UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU I- SINAVA İLİŞKİN BİLGİLER Başkanlığımız merkez teşkilatında açık bulunan kadrolara atanmak üzere 40 (kırk) Devlet Gelir Uzman Yardımcısı alınacaktır. Sınava katılma şartlarını taşıyan ve usulüne uygun olarak başvuranların; toplam kadro sayısının 20 (yirmi) katından fazla olması halinde, en yüksek KPSS (A) puanı alan adaydan başlamak üzere 20 (yirmi) katı aday giriş sınavına çağrılacaktır. KPSS (A) puanı eşit…",
-      "row_fingerprint": "d18ae07d3f3d834816cecdf138ee0abcac482d8a487e7609ecb616fa7e828a85"
-    },
-    {
-      "source": "ilan_gov_tr",
-      "external_id": "2308476",
-      "announcement_title": "Gelir İdaresi Başkanlığından Devlet Gelir Uzman Yardımcısı Alım İlanı",
-      "institution": "Gelir İdaresi Başkanlığı",
-      "url": "https://www.ilan.gov.tr/ilan/2308476/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligindan-devlet-gelir-uzman-yardimcisi-alim-ilani",
-      "apply_url": "https://www.ilan.gov.tr/ilan/2308476/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligindan-devlet-gelir-uzman-yardimcisi-alim-ilani",
-      "province": "Ankara",
-      "district": "",
-      "position_title": "Devlet Gelir Uzman Yardımcısı",
-      "quota_count": 1,
-      "cadre_status": "osym_merkezi",
-      "is_5393_49_tekniker": false,
-      "accepted_education_levels": [
         "onlisans",
         "lisans"
       ],
@@ -42458,7 +42369,7 @@
       "ok": false,
       "error_message": "Timeout: timed out",
       "fetched_count": 0,
-      "checked_at": "2026-12-10T16:22:06.184750Z"
+      "checked_at": "2026-12-10T19:58:31.726098Z"
     },
     "kamuilan_sbb": {
       "source_name": "kamuilan_sbb",
@@ -42466,16 +42377,16 @@
       "ok": false,
       "error_message": "HTTP 403: Client error '403 Forbidden' for url 'https://kamuilan.sbb.gov.tr/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "fetched_count": 0,
-      "checked_at": "2026-12-10T16:22:07.153004Z"
+      "checked_at": "2026-12-10T19:58:32.830705Z"
     },
     "iskur": {
       "source_name": "iskur",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 8,
-      "checked_at": "2026-12-10T16:23:12.494575Z",
-      "skipped_known": 50
+      "fetched_count": 6,
+      "checked_at": "2026-12-10T19:59:19.933297Z",
+      "skipped_known": 52
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
@@ -42483,16 +42394,17 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-10T16:23:24.197237Z",
+      "checked_at": "2026-12-10T19:59:31.257107Z",
       "skipped_known": 4
     },
     "ilan_gov_tr": {
       "source_name": "ilan_gov_tr",
-      "status_code": null,
-      "ok": false,
-      "error_message": "Timeout: The read operation timed out",
+      "status_code": 200,
+      "ok": true,
+      "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-10T16:23:55.991446Z"
+      "checked_at": "2026-12-10T19:59:32.387058Z",
+      "skipped_known": 3
     },
     "kariyer_kapisi": {
       "source_name": "kariyer_kapisi",
@@ -42500,9 +42412,9 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-10T16:24:00.531778Z",
+      "checked_at": "2026-12-10T19:59:33.722427Z",
       "skipped_known": 33
     }
   },
-  "feed_version": "95cd7f35ae0887eb"
+  "feed_version": "0f9bc6131d9ea154"
 }
