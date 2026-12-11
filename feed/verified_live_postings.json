@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-11T16:16:41.566129+00:00",
+  "scraped_at": "2026-12-11T19:57:20.173182+00:00",
   "source_summary": {
     "ilan_gov_tr": 86,
     "iskur": 74,
@@ -44298,7 +44298,7 @@
       "ok": false,
       "error_message": "Timeout: timed out",
       "fetched_count": 0,
-      "checked_at": "2026-12-11T16:14:51.530121Z"
+      "checked_at": "2026-12-11T19:56:29.723024Z"
     },
     "kamuilan_sbb": {
       "source_name": "kamuilan_sbb",
@@ -44306,16 +44306,16 @@
       "ok": false,
       "error_message": "HTTP 403: Client error '403 Forbidden' for url 'https://kamuilan.sbb.gov.tr/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "fetched_count": 0,
-      "checked_at": "2026-12-11T16:14:52.373425Z"
+      "checked_at": "2026-12-11T19:56:30.849698Z"
     },
     "iskur": {
       "source_name": "iskur",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 9,
-      "checked_at": "2026-12-11T16:15:33.494664Z",
-      "skipped_known": 50
+      "fetched_count": 3,
+      "checked_at": "2026-12-11T19:57:03.721661Z",
+      "skipped_known": 56
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
@@ -44323,7 +44323,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-11T16:15:43.185132Z",
+      "checked_at": "2026-12-11T19:57:12.589860Z",
       "skipped_known": 3
     },
     "ilan_gov_tr": {
@@ -44332,7 +44332,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-11T16:15:43.929827Z",
+      "checked_at": "2026-12-11T19:57:13.763445Z",
       "skipped_known": 4
     },
     "kariyer_kapisi": {
@@ -44340,10 +44340,10 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-11T16:16:02.345333Z",
-      "skipped_known": 37
+      "fetched_count": 0,
+      "checked_at": "2026-12-11T19:57:15.288165Z",
+      "skipped_known": 38
     }
   },
-  "feed_version": "a575c10133a5381c"
+  "feed_version": "727cf2c6db2fd42b"
 }
