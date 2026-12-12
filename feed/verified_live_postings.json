@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-12T14:08:18.251739+00:00",
+  "scraped_at": "2026-12-12T14:45:34.460308+00:00",
   "source_summary": {
     "ilan_gov_tr": 65,
     "iskur": 51,
@@ -31167,9 +31167,9 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-12T14:07:38.238363Z",
-      "skipped_known": 16
+      "fetched_count": 0,
+      "checked_at": "2026-12-12T14:45:07.637377Z",
+      "skipped_known": 17
     },
     "kamuilan_sbb": {
       "source_name": "kamuilan_sbb",
@@ -31177,7 +31177,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-12T14:07:38.630210Z",
+      "checked_at": "2026-12-12T14:45:07.936756Z",
       "skipped_known": 58
     },
     "iskur": {
@@ -31185,17 +31185,18 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 2,
-      "checked_at": "2026-12-12T14:08:02.631699Z",
-      "skipped_known": 37
+      "fetched_count": 0,
+      "checked_at": "2026-12-12T14:45:30.420718Z",
+      "skipped_known": 39
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-12T14:08:05.925501Z"
+      "fetched_count": 0,
+      "checked_at": "2026-12-12T14:45:31.092958Z",
+      "skipped_known": 9
     },
     "ilan_gov_tr": {
       "source_name": "ilan_gov_tr",
@@ -31203,7 +31204,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-12T14:08:06.220743Z",
+      "checked_at": "2026-12-12T14:45:31.426828Z",
       "skipped_known": 4
     },
     "kariyer_kapisi": {
@@ -31212,9 +31213,9 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-12T14:08:06.572583Z",
+      "checked_at": "2026-12-12T14:45:31.750760Z",
       "skipped_known": 38
     }
   },
-  "feed_version": "ff75b727291f2cd0"
+  "feed_version": "d366745d2fe7dd13"
 }
