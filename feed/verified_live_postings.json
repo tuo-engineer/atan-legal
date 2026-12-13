@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-13T08:12:13.487526+00:00",
+  "scraped_at": "2026-12-13T11:46:52.970074+00:00",
   "source_summary": {
     "ilan_gov_tr": 86,
     "iskur": 48,
@@ -40163,7 +40163,7 @@
       "ok": false,
       "error_message": "Timeout: timed out",
       "fetched_count": 0,
-      "checked_at": "2026-12-13T08:11:32.708747Z"
+      "checked_at": "2026-12-13T11:46:14.716661Z"
     },
     "kamuilan_sbb": {
       "source_name": "kamuilan_sbb",
@@ -40171,7 +40171,7 @@
       "ok": false,
       "error_message": "HTTP 403: Client error '403 Forbidden' for url 'https://kamuilan.sbb.gov.tr/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "fetched_count": 0,
-      "checked_at": "2026-12-13T08:11:33.730704Z"
+      "checked_at": "2026-12-13T11:46:15.754228Z"
     },
     "iskur": {
       "source_name": "iskur",
@@ -40179,7 +40179,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 2,
-      "checked_at": "2026-12-13T08:12:03.426809Z",
+      "checked_at": "2026-12-13T11:46:43.793508Z",
       "skipped_known": 34
     },
     "resmi_gazete": {
@@ -40188,7 +40188,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-13T08:12:06.086052Z"
+      "checked_at": "2026-12-13T11:46:46.278412Z"
     },
     "ilan_gov_tr": {
       "source_name": "ilan_gov_tr",
@@ -40196,7 +40196,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-13T08:12:07.132178Z",
+      "checked_at": "2026-12-13T11:46:47.275746Z",
       "skipped_known": 4
     },
     "kariyer_kapisi": {
@@ -40205,9 +40205,9 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-13T08:12:08.528000Z",
+      "checked_at": "2026-12-13T11:46:48.469558Z",
       "skipped_known": 38
     }
   },
-  "feed_version": "3cbf7acaf9b0c047"
+  "feed_version": "36ec2f030b3850cc"
 }
