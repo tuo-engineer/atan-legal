@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-15T16:21:31.193089+00:00",
+  "scraped_at": "2026-12-15T19:56:24.399535+00:00",
   "source_summary": {
     "ilan_gov_tr": 160,
     "iskur": 64,
@@ -60409,7 +60409,7 @@
       "ok": false,
       "error_message": "Timeout: timed out",
       "fetched_count": 0,
-      "checked_at": "2026-12-15T16:20:10.635827Z"
+      "checked_at": "2026-12-15T19:55:29.620614Z"
     },
     "kamuilan_sbb": {
       "source_name": "kamuilan_sbb",
@@ -60417,16 +60417,16 @@
       "ok": false,
       "error_message": "HTTP 403: Client error '403 Forbidden' for url 'https://kamuilan.sbb.gov.tr/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "fetched_count": 0,
-      "checked_at": "2026-12-15T16:20:12.804649Z"
+      "checked_at": "2026-12-15T19:55:30.703595Z"
     },
     "iskur": {
       "source_name": "iskur",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 5,
-      "checked_at": "2026-12-15T16:20:53.786829Z",
-      "skipped_known": 45
+      "fetched_count": 3,
+      "checked_at": "2026-12-15T19:56:08.218830Z",
+      "skipped_known": 47
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
@@ -60434,7 +60434,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-15T16:21:03.757511Z",
+      "checked_at": "2026-12-15T19:56:15.174421Z",
       "skipped_known": 3
     },
     "ilan_gov_tr": {
@@ -60443,7 +60443,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-15T16:21:05.353962Z",
+      "checked_at": "2026-12-15T19:56:16.301234Z",
       "skipped_known": 2
     },
     "kariyer_kapisi": {
@@ -60452,9 +60452,9 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-15T16:21:07.383976Z",
+      "checked_at": "2026-12-15T19:56:17.768962Z",
       "skipped_known": 41
     }
   },
-  "feed_version": "8308ee2fc3a5bc6f"
+  "feed_version": "438c07f8dae80f2d"
 }
