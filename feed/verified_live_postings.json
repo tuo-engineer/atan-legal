@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-20T09:21:34.438199+00:00",
+  "scraped_at": "2026-12-20T09:27:04.312900+00:00",
   "source_summary": {
     "ilan_gov_tr": 228,
     "iskur": 52,
@@ -68096,7 +68096,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-20T09:20:45.967489Z",
+      "checked_at": "2026-12-20T09:26:36.743024Z",
       "skipped_known": 19
     },
     "kamuilan_sbb": {
@@ -68104,9 +68104,9 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-20T09:20:46.632269Z",
-      "skipped_known": 73
+      "fetched_count": 0,
+      "checked_at": "2026-12-20T09:26:37.118109Z",
+      "skipped_known": 74
     },
     "iskur": {
       "source_name": "iskur",
@@ -68114,7 +68114,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-20T09:21:08.800653Z",
+      "checked_at": "2026-12-20T09:26:57.911025Z",
       "skipped_known": 44
     },
     "resmi_gazete": {
@@ -68122,8 +68122,9 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 2,
-      "checked_at": "2026-12-20T09:21:10.618843Z"
+      "fetched_count": 0,
+      "checked_at": "2026-12-20T09:26:58.464828Z",
+      "skipped_known": 4
     },
     "ilan_gov_tr": {
       "source_name": "ilan_gov_tr",
@@ -68131,7 +68132,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-20T09:21:10.908675Z",
+      "checked_at": "2026-12-20T09:26:58.717586Z",
       "skipped_known": 3
     },
     "kariyer_kapisi": {
@@ -68140,9 +68141,9 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-20T09:21:11.248214Z",
+      "checked_at": "2026-12-20T09:26:59.045231Z",
       "skipped_known": 52
     }
   },
-  "feed_version": "1c79a503b35035ec"
+  "feed_version": "53174c61541159ef"
 }
