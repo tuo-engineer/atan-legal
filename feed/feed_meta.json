@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "feed_version": "4917a0b8796a0dfa",
-  "scraped_at": "2026-12-24T14:46:18.204851+00:00",
-  "total_count": 922,
+  "feed_version": "e0a3a111d56dbb34",
+  "scraped_at": "2026-12-24T15:36:00.747061+00:00",
+  "total_count": 812,
   "source_summary": {
-    "ilan_gov_tr": 267,
-    "iskur": 81,
-    "kamuilan_sbb": 281,
-    "kariyer_kapisi": 64,
-    "resmi_gazete": 161,
+    "ilan_gov_tr": 174,
+    "iskur": 82,
+    "kamuilan_sbb": 296,
+    "kariyer_kapisi": 59,
+    "resmi_gazete": 133,
     "yerelyonetimler": 68
   }
 }
