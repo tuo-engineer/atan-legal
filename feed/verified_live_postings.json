@@ -1,14 +1,14 @@
 {
-  "scraped_at": "2026-12-24T08:30:28.158237+00:00",
+  "scraped_at": "2026-12-24T10:31:08.003750+00:00",
   "source_summary": {
     "ilan_gov_tr": 267,
-    "iskur": 77,
+    "iskur": 78,
     "kamuilan_sbb": 281,
     "kariyer_kapisi": 64,
     "resmi_gazete": 161,
     "yerelyonetimler": 68
   },
-  "total_count": 918,
+  "total_count": 919,
   "postings": [
     {
       "source": "iskur",
@@ -5332,6 +5332,89 @@
       "deadline_at": "2026-12-24",
       "raw_snippet": "İçişleriBakanlığından: SÜREUZATIMİLANI 23.11.2026 tarihli 33439 sayılı Resmî Gazete’de aslına uygun olarak yayımlanan, 07-11 Aralık 2026 tarihleri arasında başvuruları alınacak olan 4/B sözleşmeli personel alım ilanınınbaşvurusüresi18Aralık2026tarihisaat16.00’yakadaruzatılmıştır. İlanenduyurulur. 12957/1-1",
       "row_fingerprint": "8b07e4284d34b473a41b66f7df724b5ff99b5a625e353c9111f6ac10675271cd"
+    },
+    {
+      "source": "iskur",
+      "external_id": "iskur_kurum_disi_bit_0d2906c86860c28f",
+      "announcement_title": "Asfat Askeri Fabrika ve Tersane İşletme A.Ş.",
+      "institution": "Asfat Askeri Fabrika ve Tersane İşletme A.Ş.",
+      "url": "https://www.iskur.gov.tr/medya/fxcnltos/kurum-dışı-personel-talep-ilanı-asfat-aş_ek_24122026-asfat-kurum-dışı-kamu-işçi-alımı-ilan-formu-itk.pdf",
+      "apply_url": "https://www.iskur.gov.tr/medya/fxcnltos/kurum-dışı-personel-talep-ilanı-asfat-aş_ek_24122026-asfat-kurum-dışı-kamu-işçi-alımı-ilan-formu-itk.pdf",
+      "province": "İstanbul",
+      "district": "",
+      "position_title": "Deniz Proje Yönetimi Uzman Yardımcısı",
+      "quota_count": 1,
+      "cadre_status": "bit_kurum_disi",
+      "is_5393_49_tekniker": false,
+      "accepted_education_levels": [
+        "lisans"
+      ],
+      "max_education_level": null,
+      "accepted_department_codes": [
+        "4502",
+        "4062",
+        "4117"
+      ],
+      "accepted_department_names": [
+        "İnsan Kaynakları",
+        "İngilizce",
+        "Tarih"
+      ],
+      "accepted_umbrella_groups": [],
+      "required_title_classes": [],
+      "kpss_required": false,
+      "kpss_score_type": null,
+      "kpss_min_score": null,
+      "kpss_year": null,
+      "is_kpss_free_kura": false,
+      "is_temporary_program": false,
+      "special_status": "normal",
+      "special_statuses": [],
+      "max_age": null,
+      "min_age": 18,
+      "age_gun_almamis": false,
+      "age_base_rule": "deadline",
+      "exam_date": null,
+      "gender_requirement": "any",
+      "residence_scope": "national",
+      "min_residence_months": 0,
+      "residence_commitment_allowed": false,
+      "military_requirement": "none",
+      "required_driving_classes": [],
+      "min_driving_years": 0,
+      "requires_manual_gear": false,
+      "requires_src": [],
+      "requires_psychotechnic": false,
+      "height_weight_rule": "none",
+      "requires_no_claustrophobia_acrophobia": false,
+      "requires_shift_work": false,
+      "requires_hazardous_health_report": false,
+      "requires_travel_field": false,
+      "requires_security_clearance": true,
+      "forbids_upper_education": false,
+      "forbids_active_orgun_student": false,
+      "requires_no_pension": false,
+      "applies_4b_1year_rule": false,
+      "forbids_active_sgk": false,
+      "min_experience_months": 12,
+      "experience_field": null,
+      "required_certificate_ids": [],
+      "accepted_certificate_authorities": [],
+      "min_certificate_hours": null,
+      "cert_must_precede_announcement": false,
+      "min_cert_age_months": 0,
+      "transcript_accepted_for_computer": false,
+      "min_keyboard_words_3min": 0,
+      "min_yds_score": null,
+      "required_language": null,
+      "application_method": "online",
+      "selection_multiplier": "unknown",
+      "is_visual_scan": false,
+      "is_ministry_of_justice_clerk_exempt_2025": false,
+      "published_at": null,
+      "deadline_at": "2026-12-24",
+      "raw_snippet": "Meslek: Deniz Proje Yönetimi Uzman Yardımcısı | Kontenjan: 1 | Deneyim: Tercihen 1Yil | Son Başvuru: 24.12.2026 | Koşullar: Gemi insaati ve Gemi Muhendisligi Lisansmezunu olmak, tercihen alaninda yiksek lisans yapiyorolmak/mezunuolmak, Savunma Sanayii alaninda tercihen 1 yil tecrubeliolmak, Cok iyi seviyede ingilizce bilen, Sirekli ogrenmeye ve gelisime agik, Yurt ici/yurt disi…",
+      "row_fingerprint": "63e2e01870899b48ebbd1ca741e4a499706be5e1a83dd9909a49d1ee3f401c05"
     },
     {
       "source": "iskur",
@@ -83219,7 +83302,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-24T08:27:34.780596Z",
+      "checked_at": "2026-12-24T10:30:06.352017Z",
       "skipped_known": 23
     },
     "kamuilan_sbb": {
@@ -83227,44 +83310,46 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 4,
-      "checked_at": "2026-12-24T08:27:35.829380Z",
-      "skipped_known": 69
+      "fetched_count": 0,
+      "checked_at": "2026-12-24T10:30:06.789536Z",
+      "skipped_known": 73
     },
     "iskur": {
       "source_name": "iskur",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 7,
-      "checked_at": "2026-12-24T08:28:46.149379Z",
-      "skipped_known": 64
+      "fetched_count": 2,
+      "checked_at": "2026-12-24T10:30:43.864536Z",
+      "skipped_known": 71
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 3,
-      "checked_at": "2026-12-24T08:29:10.331785Z"
+      "fetched_count": 0,
+      "checked_at": "2026-12-24T10:30:44.683661Z",
+      "skipped_known": 17
     },
     "ilan_gov_tr": {
       "source_name": "ilan_gov_tr",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 3,
-      "checked_at": "2026-12-24T08:29:10.960405Z"
+      "fetched_count": 0,
+      "checked_at": "2026-12-24T10:30:45.023381Z",
+      "skipped_known": 3
     },
     "kariyer_kapisi": {
       "source_name": "kariyer_kapisi",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 3,
-      "checked_at": "2026-12-24T08:29:11.846574Z",
-      "skipped_known": 52
+      "fetched_count": 0,
+      "checked_at": "2026-12-24T10:30:45.498842Z",
+      "skipped_known": 55
     }
   },
-  "feed_version": "703e46fef421d057"
+  "feed_version": "5517ae30b4ec70c5"
 }
