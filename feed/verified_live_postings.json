@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-25T18:14:25.264187+00:00",
+  "scraped_at": "2026-12-25T18:18:37.440151+00:00",
   "source_summary": {
     "ilan_gov_tr": 276,
     "iskur": 73,
@@ -84076,27 +84076,27 @@
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-25T18:12:12.031018Z",
-      "skipped_known": 22
+      "fetched_count": 0,
+      "checked_at": "2026-12-25T18:18:00.356334Z",
+      "skipped_known": 23
     },
     "kamuilan_sbb": {
       "source_name": "kamuilan_sbb",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 1,
-      "checked_at": "2026-12-25T18:12:12.717671Z",
-      "skipped_known": 75
+      "fetched_count": 0,
+      "checked_at": "2026-12-25T18:18:00.723647Z",
+      "skipped_known": 76
     },
     "iskur": {
       "source_name": "iskur",
       "status_code": 200,
       "ok": true,
       "error_message": null,
-      "fetched_count": 6,
-      "checked_at": "2026-12-25T18:13:07.060486Z",
-      "skipped_known": 57
+      "fetched_count": 0,
+      "checked_at": "2026-12-25T18:18:24.552218Z",
+      "skipped_known": 63
     },
     "resmi_gazete": {
       "source_name": "resmi_gazete",
@@ -84104,7 +84104,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-25T18:13:07.726647Z",
+      "checked_at": "2026-12-25T18:18:25.282604Z",
       "skipped_known": 25
     },
     "ilan_gov_tr": {
@@ -84113,7 +84113,7 @@
       "ok": true,
       "error_message": null,
       "fetched_count": 0,
-      "checked_at": "2026-12-25T18:13:07.995490Z",
+      "checked_at": "2026-12-25T18:18:25.567636Z",
       "skipped_known": 3
     },
     "kariyer_kapisi": {
@@ -84122,8 +84122,8 @@
       "ok": false,
       "error_message": "ConnectError: [Errno 11002] getaddrinfo failed",
       "fetched_count": 0,
-      "checked_at": "2026-12-25T18:13:10.555463Z"
+      "checked_at": "2026-12-25T18:18:30.652749Z"
     }
   },
-  "feed_version": "fd12762588ed7068"
+  "feed_version": "5a6aaac856dc5edd"
 }
